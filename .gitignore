@@ -1,0 +1,18 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+
+# generated figures (regenerate by running the scripts)
+*.png
+
+# paper / non-code artifacts (kept out of the code repo)
+PAPER.*
+references.bib
+*.pdf
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
